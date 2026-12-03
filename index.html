@@ -17,7 +17,7 @@
 
         const p = document.createElement("p");
             
-        p.innerHTML = data.coords.longitude + ", " + data.coords.latitude
+        p.innerHTML = "Longitude: " + data.coords.longitude + ", Latitude: " + data.coords.latitude
         document.getElementById("p").appendChild(p)
     }, (err) => {
         const p = document.createElement("p");
