@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <h1>Location</h1>
+    <p id="p"></p>
+
+
+</body>
+
+<script>
+    navigator.geolocation.getCurrentPosition((data) => {
+
+        const p = document.createElement("p");
+            
+        p.innerHTML = data.coords.longitude + ", " + data.coords.latitude
+        document.getElementById("p").appendChild(p)
+    }, (err) => {
+        const p = document.createElement("p");
+            
+        p.innerHTML = err.message
+        document.getElementById("p").appendChild(p)
+
+    })
+</script>
+</html>
